@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+         
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+		<link rel="stylesheet" type="text/css" href="../views/styles.css" />
+		<title>Dad Jokes</title>
+	</head>
+	<body onload="getRandomJokes()">
+		<div class="jumbotron text-center">
+			<h1 class="display-4">Dad Jokes</h1>
+			<p class="lead">Get ready to laugh!</p>
+			<hr class="my-4" />
+			<h3 id="joke-question"></h3>
+			<p id="joke-answer"></p>
+			<button class="btn btn-primary" id="get-jokes">
+				Get Another Joke
+			</button>
+			<a href="../features/addjoke/addjoke.html" class="btn btn-success"
+				>Add a joke</a
+			>
+			<a href="../features/jokelist/jokelist.html"
+             class="btn btn-info"
+				>List of all jokes</a
+			>
+		</div>
+
+		<script src="../views/main.js"></script>
+
+		<footer>
+			<center>
+				<p><font color="white">&copy; S. Bucharan</font></p>
+			</center>
+		</footer>
+	</body>
+</html>
